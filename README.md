@@ -1,8 +1,11 @@
 # Trabajo Integrador 2026 – Taller de Lenguajes (Python)
 
-Repositorio del trabajo integrador del grupo 52, turno virtual.
+Trabajo **integrador** de la materia **Taller de Lenguajes (Python)**, cursada en la
+**Facultad de Informática** de la **Universidad Nacional de La Plata (UNLP)** — La Plata,
+Argentina. Desarrollado por el **grupo 52** (turno virtual) como cierre de la cursada:
+integra en un único proyecto los contenidos vistos a lo largo de la materia.
 
-## Alumnos:
+## Alumnos
    - Pedro Capoccetti
    - Eliseo Chiavassa
    - Ignacio Guichon
@@ -10,8 +13,24 @@ Repositorio del trabajo integrador del grupo 52, turno virtual.
 
 ## 1. Descripción
 
-Este proyecto contiene la resolución de una serie de ejercicios prácticos en Python orientados al uso de estructuras de datos, procesamiento de información y buenas prácticas de programación.
-Además, realizaremos distintas operaciones de ingeniería y limpieza de datos, sumado a algunos ejercicios que dejan preparado el terreno para la visualización y análisis a través de Streamlit.
+El trabajo reúne, en un mismo proyecto, los temas centrales de la materia: programación en
+Python, manejo de estructuras de datos, procesamiento de información, e ingeniería y limpieza
+de datos, hasta llegar a la visualización y el análisis interactivo.
+
+Como caso de aplicación se trabaja sobre **datasets reales de biodiversidad** —registros de
+aves y observaciones de naturaleza provenientes de la **Colección Ornitológica del IADIZA
+(CCT CONICET Mendoza)**, **iNaturalist** y **xeno-canto**—, sobre los que se realiza:
+
+- **Resolución de ejercicios prácticos** en Python (estructuras de datos, procesamiento de
+  información y buenas prácticas), documentados y resueltos en notebooks de Jupyter.
+- **Ingeniería y limpieza de datos**: normalización y transformación de los datasets crudos
+  (`raw_datasets`) hacia datasets procesados (`processed_datasets`) listos para analizar.
+- **Análisis y visualización** de los datos, con mapas geográficos (*folium*) y gráficos
+  interactivos (*plotly*).
+- Una **aplicación interactiva en Streamlit** que integra lo anterior y permite explorar los
+  registros: búsqueda, gestión de registros y visualización de reportes y gráficos.
+
+Stack principal: **Python** con *pandas*, *Jupyter*, *Streamlit*, *folium* y *plotly*.
 
 ## 2. Instrucciones
 
