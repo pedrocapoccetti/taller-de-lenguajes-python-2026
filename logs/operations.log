@@ -1,0 +1,51 @@
+2026-06-02 17:46:00.251822 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 17:54:56.229622 | INSERT | dataset=occurrence.xeno-canto.txt
+2026-06-02 18:02:22.279836 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 18:08:29.149101 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 18:17:34.691696 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 18:21:48.755983 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 18:25:19.444423 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 19:24:42.147938 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 19:34:21.193853 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-02 19:54:03.207346 | INSERT | dataset=occurrence.xeno-canto.txt
+2026-06-03 10:07:32.782086 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 12:19:53.909798 | UPDATE | dataset=occurrence.iadiza.txt | id=d2cacb98-9232-4ef9-94c7-c0c580867524
+2026-06-03 12:42:40.336394 | UPDATE | dataset=occurrence.iadiza.txt | id=d2cacb98-9232-4ef9-94c7-c0c580867524
+2026-06-03 12:59:21.720278 | DELETE | dataset=occurrence.iadiza.txt | id=0890ad9f-7f12-403d-894a-2dad9428ab57
+2026-06-03 13:16:23.319428 | DELETE | dataset=occurrence.iadiza.txt | id=0890ad9f-7f12-403d-894a-2dad9428ab57
+2026-06-03 13:25:03.593907 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 13:34:30.944622 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 13:35:45.463116 | UPDATE | dataset=occurrence.iadiza.txt | id=4e7814f4-4e1e-4e2b-802d-bf2428dd46d4
+2026-06-03 13:36:20.129239 | DELETE | dataset=occurrence.iadiza.txt | id=0890ad9f-7f12-403d-894a-2dad9428ab57
+2026-06-03 13:51:56.632518 | INSERT | dataset=occurrence.xeno-canto.txt
+2026-06-03 13:52:47.871244 | UPDATE | dataset=occurrence.xeno-canto.txt | id=ed9e819b-4352-40dd-b9f3-f3c507d7b9ea
+2026-06-03 13:53:17.721789 | DELETE | dataset=occurrence.xeno-canto.txt | id=3792c4ac-a754-48a0-91c7-fa7008268017
+2026-06-03 14:01:47.675449 | DELETE | dataset=occurrence.iadiza.txt | modo=valor | columna=countryCode | valores=['AR']
+2026-06-03 14:02:51.327252 | DELETE | dataset=occurrence.iadiza.txt | modo=valor | columna=countryCode | valores=['AR', 'CL', 'UY']
+2026-06-03 14:05:12.978391 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 14:05:25.471368 | DELETE | dataset=occurrence.iadiza.txt | modo=valor | columna=countryCode | valores=['AR', 'CL']
+2026-06-03 14:06:14.311715 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 14:06:19.566776 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 14:12:09.516925 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 14:12:51.338945 | DELETE | dataset=occurrence.iadiza.txt | modo=condicion | columna=countryCode | operador=== | valor=AR
+2026-06-03 14:13:44.385707 | DELETE | dataset=occurrence.iadiza.txt | modo=condicion | columna=countryCode | operador=!= | valor=AR
+2026-06-03 14:23:45.997450 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 14:23:56.409072 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 14:35:01.674172 | DELETE | dataset=observations.inaturalist.csv | modo=condicion | columna=coordinateUncertaintyInMeters | operador=> | valor=10100
+2026-06-03 21:22:19.594215 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-03 21:28:06.885829 | UPDATE | dataset=occurrence.iadiza.txt | id=f32bb1f0-53b5-4387-9db6-459f7aa60f01
+2026-06-04 09:41:31.425892 | INSERT | dataset=occurrence.iadiza.txt
+2026-06-04 09:42:54.189747 | UPDATE | dataset=occurrence.iadiza.txt | id=b151e9cc-162b-497b-a099-ac47644437a9
+2026-06-04 09:43:32.729177 | DELETE | dataset=occurrence.iadiza.txt | id=4ed202a6-0214-48b2-b22c-12f569c7536a
+2026-06-04 09:44:39.716803 | DELETE | dataset=occurrence.iadiza.txt | modo=valor | columna=decimalLongitude | valores=['-50.1']
+2026-06-04 09:45:46.149857 | DELETE | dataset=occurrence.iadiza.txt | modo=condicion | columna=scientificName | operador=== | valor=Ave fénix
+2026-06-04 10:07:06.940815 | INSERT | dataset=observations.inaturalist.csv
+2026-06-04 10:13:24.785767 | UPDATE | dataset=observations.inaturalist.csv | id=6fc10f8a-0e51-41c2-963b-a109bca0a564
+2026-06-04 10:17:12.779479 | DELETE | dataset=observations.inaturalist.csv | id=b537a591-bbaf-4452-a5e1-0252bc0109b2
+2026-06-04 10:20:17.632142 | DELETE | dataset=observations.inaturalist.csv | modo=valor | columna=occurrenceID | valores=['168be346-c40a-4cee-a965-00bd680e9b9a']
+2026-06-04 10:25:53.259051 | DELETE | dataset=observations.inaturalist.csv | modo=condicion | columna=eventDate | operador=== | valor=2022-04-30
+2026-06-04 10:26:34.631718 | INSERT | dataset=occurrence.xeno-canto.txt
+2026-06-04 10:27:20.589824 | UPDATE | dataset=occurrence.xeno-canto.txt | id=97cb9ed5-a2ee-4c03-ade7-6062c139caa1
+2026-06-04 10:27:50.676042 | DELETE | dataset=occurrence.xeno-canto.txt | id=ed9e819b-4352-40dd-b9f3-f3c507d7b9ea
+2026-06-04 10:28:27.872620 | DELETE | dataset=occurrence.xeno-canto.txt | modo=valor | columna=scientificName | valores=['Colibrí']
+2026-06-04 10:29:25.394785 | DELETE | dataset=occurrence.xeno-canto.txt | modo=condicion | columna=eventDate | operador=== | valor=2025-05-03

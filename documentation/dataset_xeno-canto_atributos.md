@@ -1,0 +1,41 @@
+# Documentación del Dataset Xeno-canto (Punto 1.B)
+
+### Atributos del archivo `Occurrence.txt`
+ 
+- **id:** Identificador de la ocurrencia en el dataset (ejemplo: '999540@XC').
+- **occurrenceID:** Identificador único de la ocurrencia como url (ejemplo: 'https://data.biodiversitydata.nl/xeno-canto/observation/XC999540').
+- **catalogNumber:** Número de catálogo (ejemplo: 'XC999540').
+- **basisOfRecord:** Tipo de registro (ejemplo: 'HumanObservation').
+- **collectionCode:** Código de la colección (ejemplo: 'Wildlife sounds - Birds').
+- **dynamicProperties:** Una lista de mediciones, datos, características o afirmaciones adicionales sobre el registro. Su propósito es proporcionar un mecanismo para la estructuración del contenido (ejemplo: '{""recordingDevice"":""Audiornis 014 & Zoom 4Hn"",""microphone"":""Zoom 4Hn""}').
+- **otherCatalogNumbers:** Una lista (concatenada y separada) de números de catálogo completos anteriores o alternativos u otros identificadores utilizados por humanos para la misma ocurrencia, ya sea en el conjunto de datos o colección actual o en cualquier otro (ejemplo: '0').
+- **genus:** El nombre científico completo del género en el que se clasifica el taxón (ejemplo: 'Elaenia').
+- **specificEpithet:** El nombre del primer epíteto o epíteto de especie del nombre científico (ejemplo: chilensis').
+- **infraspecificEpithet:** El nombre del epíteto infraespecífico más bajo o terminal del nombre científico, excluyendo cualquier designación de rango (ejemplo: 'australis').
+- **scientificName:** Nombre científico de la especie registrada (ejemplo: 'Elaenia chilensis').
+- **taxonRank:** Rango taxonómico del ejemplar (ejemplo: 'species').
+- **kingdom:** Reino del ejemplar (ejemplo: 'Animalia').
+- **family:** Familia del ejemplar (ejemplo: 'Tyrannidae').
+- **higherClassification:** Una lista (concatenada y separada) de nombres de taxones que termina en el rango inmediatamente superior al taxón referenciado (ejemplo: 'Animalia|PASSERIFORMES|Tyrannidae').
+- **nomenclaturalCode:** Código de nomenclatura sobre el cual se construye el nombre científico (ejemplo: 'ICZN').
+- **identificationRemarks:** Comentarios sobre la identificación de la observación (ejemplo: 'identification questioned').
+- **vernacularName:** Nombre común de la especie (ejemplo: 'Chilean Elaenia').
+- **longitudeDecimal:** Coordenadas geográficas de la grabación - longitud (ejemplo: '-34.6037').
+- **latitudeDecimal:** Coordenadas geográficas de la grabación - latitud (ejemplo: '-58.3816').
+- **geodeticDatum:** Sistema de referencia geodésico (ejemplo: 'WGS84').
+- **country:** País de la observación (ejemplo: 'Argentina').
+- **locality:** Localidad de la observación (ejemplo: 'Victoria, Entre Ríos').
+- **verbatimElevation:** Elevación sobre el nivel del mar en crudo (ejemplo: '10m').
+- **recordedBy:** Nombre del observador/registrador (ejemplo: 'Franco Vushurovich').
+- **eventDate:** Fecha de la grabación (ejemplo: '2025-05-03').
+- **eventTime:** Hora de la grabación (ejemplo: '11:22').
+- **verbatimEventDate:** Fecha de la observación en crudo (ejemplo: '2025-05-03').
+- **fieldNotes:** Notas de la observación (ejemplo: 'Vocalizando a baja altura en el denso albardón de Salix humbltiana y Tessaria integrifolia (Bosque de galería a 100mt del Río Paraná)..  .  Migratory bird calling in the gallery forest nearby Parana river..  .  *Elaenia albiceps chilensis.  .; animal seen:no; playback used:no').
+- **behavior:** El comportamiento del ejemplar al momento de la observación (ejemplo: 'call').
+- **sex:** Género del ejemplar (ejemplo: 'undetermined').
+- **lifeStage:** El estadío en la vida del organismo en que la ocurrencia sucedió (ejemplo: 'uncertain').
+- **preparations:** Preparaciones asociadas (ejemplo: 'in the hand').
+- **references:** Referencias asociadas (ejemplo: 'https://data.biodiversitydata.nl/xeno-canto/observation/XC999540').
+- **Associated Taxa:** Lista de identificadores o nombres del Taxón asociado y sus respecetivas ocurrencias (ejemplo: 'has background sounds: Vanellus chilensis|Phacellodomus ruber|Agelaioides badius').
+- **rightsHolder:** Responsable de los derechos (ejemplo: 'Franco Vushurovich').
+- **license:** Licencia de uso (ejemplo: 'CC BY-NC').

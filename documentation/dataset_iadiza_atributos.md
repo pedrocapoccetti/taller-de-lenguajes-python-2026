@@ -1,0 +1,234 @@
+# Documentación del Dataset IADIZA (Punto 1.B)
+
+### Atributos del archivo `occurrence.txt`
+
+- **gbifID:** Identificador único del registro en GBIF (ejemplo: '1660908055').
+- **accessRights:** Información sobre los derechos de acceso al recurso (*No existen valores*).
+- **bibliographicCitation:** Cita bibliográfica recomendada para el recurso (*No existen valores*).
+- **language:** Idioma del recurso (*No existen valores*).
+- **license:** Licencia de uso de los datos (ejemplo: 'CC_BY_NC_4_0').
+- **modified:** Fecha de última modificación del registro (ejemplo: '2015-05-19T00:00:00Z').
+- **publisher:** Entidad que publica el recurso (*No existen valores*).
+- **references:** Referencias externas asociadas al recurso (*No existen valores*).
+- **rightsHolder:** Persona u organización titular de los derechos (*No existen valores*).
+- **type:** Tipo de recurso (*No existen valores*).
+- **institutionID:** Identificador de la institución (*No existen valores*).
+- **collectionID:** Identificador de la colección (*No existen valores*).
+- **datasetID:** Identificador del dataset (*No existen valores*).
+- **institutionCode:** Código de la institución que custodia el registro (ejemplo: 'IADIZA').
+- **collectionCode:** Código de la colección dentro de la institución (ejemplo: 'COI').
+- **datasetName:** Nombre del dataset (*No existen valores*).
+- **ownerInstitutionCode:** Código de la institución propietaria (*No existen valores*).
+- **basisOfRecord:** Tipo de registro biológico (ejemplo: 'PRESERVED_SPECIMEN').
+- **informationWithheld:** Información que fue omitida del registro (*No existen valores*).
+- **dataGeneralizations:** Generalizaciones aplicadas a los datos (*No existen valores*).
+- **dynamicProperties:** Propiedades adicionales en formato estructurado (*No existen valores*).
+- **occurrenceID:** Identificador único de la ocurrencia (ejemplo: 'IADIZA:COI:006861').
+- **catalogNumber:** Número de catálogo del espécimen (ejemplo: '6861').
+- **recordNumber:** Número de registro asignado por el colector (*No existen valores*).
+- **recordedBy:** Persona(s) que registraron el evento (ejemplo: 'R.G. Spurr').
+- **recordedByID:** Identificador del registrador (*No existen valores*).
+- **individualCount:** Cantidad de individuos observados (*No existen valores*).
+- **organismQuantity:** Cantidad medida del organismo (*No existen valores*).
+- **organismQuantityType:** Tipo de medida de la cantidad (*No existen valores*).
+- **sex:** Sexo del organismo (*No existen valores*).
+- **lifeStage:** Etapa del ciclo de vida (*No existen valores*).
+- **reproductiveCondition:** Estado reproductivo del organismo (*No existen valores*).
+- **caste:** Casta o rol en organismos sociales (*No existen valores*).
+- **behavior:** Comportamiento observado (*No existen valores*).
+- **vitality:** Estado de vida del organismo (*No existen valores*).
+- **establishmentMeans:** Forma en que la especie se estableció en el área (*No existen valores*).
+- **degreeOfEstablishment:** Nivel de establecimiento de la población (*No existen valores*).
+- **pathway:** Vía de introducción al área (*No existen valores*).
+- **georeferenceVerificationStatus:** Estado de verificación de la georreferenciación (*No existen valores*).
+- **occurrenceStatus:** Estado de presencia del organismo (ejemplo: 'PRESENT').
+- **preparations:** Tipo de preparación del espécimen (*No existen valores*).
+- **disposition:** Estado o disposición del espécimen (*No existen valores*).
+- **associatedOccurrences:** Otras ocurrencias asociadas (*No existen valores*).
+- **associatedReferences:** Referencias asociadas (*No existen valores*).
+- **associatedSequences:** Secuencias genéticas asociadas (*No existen valores*).
+- **associatedTaxa:** Taxones relacionados (*No existen valores*).
+- **otherCatalogNumbers:** Otros números de catálogo (*No existen valores*).
+- **occurrenceRemarks:** Comentarios adicionales sobre la ocurrencia (*No existen valores*).
+- **organismID:** Identificador del organismo (*No existen valores*).
+- **organismName:** Nombre del organismo (e*No existen valores*).
+- **organismScope:** Alcance o contexto del organismo (*No existen valores*).
+- **associatedOrganisms:** Organismos asociados al registro (*No existen valores*).
+- **previousIdentifications:** Identificaciones previas del organismo (*No existen valores*).
+- **organismRemarks:** Comentarios adicionales sobre el organismo (*No existen valores*).
+- **materialEntityID:** Identificador de la entidad material (*No existen valores*).
+- **materialEntityRemarks:** Comentarios sobre la entidad material (*No existen valores*).
+- **verbatimLabel:** Etiqueta original del espécimen (*No existen valores*).
+- **materialSampleID:** Identificador de la muestra material (*No existen valores*).
+- **eventID:** Identificador del evento de muestreo (*No existen valores*).
+- **parentEventID:** Identificador del evento padre (*No existen valores*).
+- **eventType:** Tipo de evento (*No existen valores*).
+- **fieldNumber:** Número de campo asignado al evento (*No existen valores*).
+- **eventDate:** Fecha del evento (*No existen valores*).
+- **eventTime:** Hora del evento (*No existen valores*).
+- **startDayOfYear:** Día inicial del año del evento (*No existen valores*).
+- **endDayOfYear:** Día final del año del evento (*No existen valores*).
+- **year:** Año del evento (*No existen valores*).
+- **month:** Mes del evento (*No existen valores*).
+- **day:** Día del evento (*No existen valores*).
+- **verbatimEventDate:** Fecha original sin procesar (*No existen valores*).
+- **habitat:** Descripción del hábitat (*No existen valores*).
+- **samplingProtocol:** Protocolo de muestreo utilizado (*No existen valores*).
+- **sampleSizeValue:** Tamaño de la muestra (*No existen valores*).
+- **sampleSizeUnit:** Unidad de medida del tamaño de muestra (*No existen valores*).
+- **samplingEffort:** Esfuerzo de muestreo realizado (*No existen valores*).
+- **fieldNotes:** Notas de campo (*No existen valores*).
+- **eventRemarks:** Comentarios sobre el evento (*No existen valores*).
+- **locationID:** Identificador de la ubicación (*No existen valores*).
+- **higherGeographyID:** Identificador de la geografía superior (*No existen valores*).
+- **higherGeography:** Descripción de la geografía superior (*No existen valores*).
+- **continent:** Continente (ejemplo: 'SOUTH_AMERICA).
+- **waterBody:** Cuerpo de agua asociado (*No existen valores*).
+- **islandGroup:** Grupo de islas (*No existen valores*).
+- **island:** Isla (*No existen valores*).
+- **countryCode:** Código del país (ejemplo: 'AR').
+- **stateProvince:** Provincia o estado (ejemplo: 'Río Negro').
+- **county:** Condado o departamento (ejemplo: 'Pilcaniyeu').
+- **municipality:** Municipio o localidad administrativa (*No existen valores*).
+- **locality:** Descripción específica del lugar (ejemplo: 'Lago Los Juncos, Est. Perito Moreno 900m').
+- **verbatimLocality:** Localidad en formato original (*No existen valores*).
+- **verbatimElevation:** Elevación original registrada (*No existen valores*).
+- **verticalDatum:** Sistema de referencia vertical (*No existen valores*).
+- **verbatimDepth:** Profundidad registrada originalmente (*No existen valores*).
+- **minimumDistanceAboveSurfaceInMeters:** Distancia mínima sobre la superficie (*No existen valores*).
+- **maximumDistanceAboveSurfaceInMeters:** Distancia máxima sobre la superficie (*No existen valores*).
+- **locationAccordingTo:** Fuente de la información de ubicación (*No existen valores*).
+- **locationRemarks:** Comentarios sobre la ubicación (*No existen valores*).
+- **decimalLatitude:** Latitud en grados decimales (*No existen valores*).
+- **decimalLongitude:** Longitud en grados decimales (*No existen valores*).
+- **coordinateUncertaintyInMeters:** Incertidumbre de la coordenada en metros (*No existen valores*).
+- **coordinatePrecision:** Precisión de las coordenadas geográficas (*No existen valores*).
+- **pointRadiusSpatialFit:** Ajuste espacial del radio del punto (*No existen valores*).
+- **verbatimCoordinateSystem:** Sistema de coordenadas original (*No existen valores*).
+- **verbatimSRS:** Sistema de referencia espacial original (*No existen valores*).
+- **footprintWKT:** Representación espacial en formato WKT (*No existen valores*).
+- **footprintSRS:** Sistema de referencia del footprint (*No existen valores*).
+- **footprintSpatialFit:** Ajuste espacial del footprint (*No existen valores*).
+- **georeferencedBy:** Persona que realizó la georreferenciación (*No existen valores*).
+- **georeferencedDate:** Fecha de georreferenciación (*No existen valores*).
+- **georeferenceProtocol:** Protocolo utilizado para georreferenciar (*No existen valores*).
+- **georeferenceSources:** Fuentes utilizadas para la georreferenciación (*No existen valores*).
+- **georeferenceRemarks:** Comentarios sobre la georreferenciación (*No existen valores*).
+- **geologicalContextID:** Identificador del contexto geológico (*No existen valores*).
+- **earliestEonOrLowestEonothem:** Eón más antiguo o unidad geológica inferior (*No existen valores*).
+- **latestEonOrHighestEonothem:** Eón más reciente o unidad geológica superior (*No existen valores*).
+- **earliestEraOrLowestErathem:** Era geológica más antigua (*No existen valores*).
+- **latestEraOrHighestErathem:** Era geológica más reciente (*No existen valores*).
+- **earliestPeriodOrLowestSystem:** Período geológico más antiguo (*No existen valores*).
+- **latestPeriodOrHighestSystem:** Período geológico más reciente (*No existen valores*).
+- **earliestEpochOrLowestSeries:** Época geológica más antigua (*No existen valores*).
+- **latestEpochOrHighestSeries:** Época geológica más reciente (*No existen valores*).
+- **earliestAgeOrLowestStage:** Edad geológica más antigua (*No existen valores*).
+- **latestAgeOrHighestStage:** Edad geológica más reciente (*No existen valores*).
+- **lowestBiostratigraphicZone:** Zona bioestratigráfica inferior (*No existen valores*).
+- **highestBiostratigraphicZone:** Zona bioestratigráfica superior (*No existen valores*).
+- **lithostratigraphicTerms:** Términos litoestratigráficos (*No existen valores*).
+- **group:** Grupo geológico (*No existen valores*).
+- **formation:** Formación geológica (*No existen valores*).
+- **member:** Miembro geológico (*No existen valores*).
+- **bed:** Estrato o capa geológica (*No existen valores*).
+- **identificationID:** Identificador de la identificación taxonómica (*No existen valores*).
+- **verbatimIdentification:** Identificación original registrada (*No existen valores*).
+- **identificationQualifier:** Calificador de la identificación (*No existen valores*).
+- **typeStatus:** Estado de tipo (*No existen valores*).
+- **identifiedBy:** Persona que realizó la identificación (*No existen valores*).
+- **identifiedByID:** Identificador de quien identificó (*No existen valores*).
+- **dateIdentified:** Fecha de identificación (*No existen valores*).
+- **identificationReferences:** Referencias usadas para identificar (*No existen valores*).
+- **identificationVerificationStatus:** Estado de verificación de la identificación (*No existen valores*).
+- **identificationRemarks:** Comentarios sobre la identificación (*No existen valores*).
+- **taxonID:** Identificador del taxón (*No existen valores*).
+- **scientificNameID:** Identificador del nombre científico (*No existen valores*).
+- **acceptedNameUsageID:** Identificador del nombre aceptado (*No existen valores*).
+- **parentNameUsageID:** Identificador del taxón padre (*No existen valores*).
+- **originalNameUsageID:** Identificador del nombre original (*No existen valores*).
+- **nameAccordingToID:** Identificador de la fuente del nombre (*No existen valores*).
+- **namePublishedInID:** Identificador de la publicación del nombre (*No existen valores*).
+- **taxonConceptID:** Identificador del concepto taxonómico (*No existen valores*).
+- **scientificName:** Nombre científico del organismo (ejemplo: 'Chloephaga picta (J.F.Gmelin, 1789)')
+- **acceptedNameUsage:** Nombre aceptado del taxón (*No existen valores*).
+- **parentNameUsage:** Nombre del taxón padre (*No existen valores*).
+- **originalNameUsage:** Nombre original del taxón (*No existen valores*).
+- **nameAccordingTo:** Fuente que define el nombre científico (*No existen valores*).
+- **namePublishedIn:** Publicación donde se definió el nombre (*No existen valores*).
+- **namePublishedInYear:** Año de publicación del nombre (*No existen valores*).
+- **higherClassification:** Clasificación taxonómica superior (*No existen valores*).
+- **kingdom:** Reino biológico (ejemplo: 'Animalia')
+- **phylum:** Filo del organismo (ejemplo: 'Chordata')
+- **class:** Clase del organismo (ejemplo: 'Aves')
+- **order:** Orden taxonómico (ejemplo: 'Anseriformes')
+- **superfamily:** Superfamilia taxonómica (*No existen valores*).
+- **family:** Familia taxonómica (ejemplo: 'Anatidae')
+- **subfamily:** Subfamilia taxonómica (*No existen valores*).
+- **tribe:** Tribu taxonómica (*No existen valores*).
+- **subtribe:** Subtribu taxonómica (*No existen valores*).
+- **genus:** Género del organismo (ejemplo: 'Chloephaga')
+- **genericName:** Nombre genérico (ejemplo: 'Chloephaga')
+- **subgenus:** Subgénero (*No existen valores*).
+- **infragenericEpithet:** Epíteto infragenérico (*No existen valores*).
+- **specificEpithet:** Epíteto específico (ejemplo: 'picta')
+- **infraspecificEpithet:** Epíteto infraespecífico (ejemplo: 'luteiventris')
+- **cultivarEpithet:** Epíteto de cultivar (*No existen valores*).
+- **taxonRank:** Rango taxonómico (ejemplo: 'SPECIES')
+- **verbatimTaxonRank:** Rango taxonómico original (*No existen valores*).
+- **vernacularName:** Nombre común (*No existen valores*).
+- **nomenclaturalCode:** Código nomenclatural (*No existen valores*).
+- **taxonomicStatus:** Estado taxonómico (ejemplo: 'ACCEPTED')
+- **nomenclaturalStatus:** Estado nomenclatural (*No existen valores*).
+- **taxonRemarks:** Comentarios sobre el taxón (*No existen valores*).
+- **datasetKey:** Identificador del dataset en GBIF (ejemplo: 'a0d072fc-e6be-45d7-9fa8-afa4b38b788a')
+- **publishingCountry:** País que publica el dataset (ejemplo: 'AR')
+- **lastInterpreted:** Fecha de última interpretación del registro (ejemplo: '2025-11-25T07:12:45.267Z')
+- **elevation:** Elevación en metros (*No existen valores*).
+- **elevationAccuracy:** Precisión de la elevación (*No existen valores*).
+- **depth:** Profundidad (*No existen valores*).
+- **depthAccuracy:** Precisión de la profundidad (*No existen valores*).
+- **distanceFromCentroidInMeters:** Distancia al centroide geográfico (*No existen valores*).
+- **issue:** Problemas detectados en el registro (ejemplo: 'CONTINENT_DERIVED_FROM_COUNTRY;IDENTIFIED_DATE_INVALID;INSTITUTION_MATCH_NONE')
+- **taxonomicIssue:** Problemas taxonómicos (*No existen valores*).
+- **nonTaxonomicIssue:** Problemas no taxonómicos (*No existen valores*).
+- **mediaType:** Tipo de medio asociado (*No existen valores*).
+- **hasCoordinate:** Indica si tiene coordenadas (ejemplo: 'false')
+- **hasGeospatialIssues:** Indica si hay problemas geoespaciales (ejemplo: 'false')
+- **taxonKey:** Identificador numérico del taxón (ejemplo: '5232428')
+- **acceptedTaxonKey:** Identificador del taxón aceptado (ejemplo: '5232428')
+- **kingdomKey:** Identificador del reino (ejemplo: '1')
+- **phylumKey:** Identificador del filo (ejemplo: '44')
+- **classKey:** Identificador de la clase (ejemplo: '212')
+- **orderKey:** Identificador del orden (ejemplo: '1108')
+- **superfamilyKey:** Identificador de la superfamilia (*No existen valores*).
+- **familyKey:** Identificador de la familia (ejemplo: '2986')
+- **subfamilyKey:** Identificador de la subfamilia (*No existen valores*).
+- **tribeKey:** Identificador de la tribu (*No existen valores*).
+- **subtribeKey:** Identificador de la subtribu (*No existen valores*).
+- **genusKey:** Identificador del género (ejemplo: '2497988')
+- **subgenusKey:** Identificador del subgénero (*No existen valores*).
+- **speciesKey:** Identificador de la especie (ejemplo: '5232428')
+- **species:** Nombre de la especie (ejemplo: 'Chloephaga picta')
+- **acceptedScientificName:** Nombre científico aceptado (ejemplo: 'Chloephaga picta (J.F.Gmelin, 1789)')
+- **verbatimScientificName:** Nombre científico original (ejemplo: 'Chloephaga picta')
+- **typifiedName:** Nombre tipificado (*No existen valores*).
+- **protocol:** Protocolo de adquisición del dato (ejemplo: 'EML')
+- **lastParsed:** Fecha de último parseo (ejemplo: '2025-11-25T07:12:45.267Z')
+- **lastCrawled:** Fecha de última recolección del dato (ejemplo: '2025-11-24T06:34:24.956Z')
+- **isInvasive:** Indica si la especie es invasora (*No existen valores*).
+- **repatriated:** Indica si el dato fue repatriado (ejemplo: 'false')
+- **relativeOrganismQuantity:** Cantidad relativa del organismo (*No existen valores*).
+- **projectId:** Identificador de proyecto asociado (*No existen valores*).
+- **isSequenced:** Indica si tiene secuencia genética (ejemplo: 'false')
+- **gbifRegion:** Región GBIF (ejemplo: 'LATIN_AMERICA')
+- **publishedByGbifRegion:** Región GBIF de publicación (ejemplo: 'LATIN_AMERICA')
+- **level0Gid:** Identificador geográfico nivel 0 (*No existen valores*).
+- **level0Name:** Nombre geográfico nivel 0 (*No existen valores*).
+- **level1Gid:** Identificador geográfico nivel 1 (*No existen valores*).
+- **level1Name:** Nombre geográfico nivel 1 (*No existen valores*).
+- **level2Gid:** Identificador geográfico nivel 2 (*No existen valores*).
+- **level2Name:** Nombre geográfico nivel 2 (*No existen valores*).
+- **level3Gid:** Identificador geográfico nivel 3 (*No existen valores*).
+- **level3Name:** Nombre geográfico nivel 3 (*No existen valores*).
+- **iucnRedListCategory:** Categoría de conservación según IUCN (ejemplo: 'LC')

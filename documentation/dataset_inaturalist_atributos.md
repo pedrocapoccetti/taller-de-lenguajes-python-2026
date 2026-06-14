@@ -1,0 +1,52 @@
+# Documentación del Dataset iNaturalist (Punto 1.B)
+
+### Atributos del archivo `observations.csv`
+
+- **id:** Identificador único de la ocurrencia (ejemplo: '42369866').
+- **occurrenceID:** Identificador de la ocurrencia (ejemplo: 'https://www.inaturalist.org/observations/42369866').
+- **basisOfRecord:** Tipo de registro (ejemplo: 'HumanObservation').
+- **modified:** Fecha de última modificación (ejemplo: '2026-02-16').
+- **institutionCode:** Código de la institución (ejemplo: 'iNaturalist').
+- **collectionCode:** Código de la colección (ejemplo: 'Observations').
+- **datasetName:** Nombre del dataset (ejemplo: 'iNaturalist research-grade observations').
+- **informationWithheld:** Información adicional del registro (ejemplo: 'Coordinate uncertainty increased to 29304m at the request of the observer').
+- **catalogNumber:** Número de catálogo (ejemplo: '42369866').
+- **references:** URL de referencia  (ejemplo: 'https://www.inaturalist.org/observations/4236986'6)
+- **occurrenceRemarks:** Observaciones adicionales (ejemplo: 'Ejemplar con la pata derecha fracturada.').
+- **recordedBy:** Nombre del observador (ejemplo: 'Pablo H Capovilla').
+- **recordedByID:** ID del observador (ejemplo: 'https://orcid.org/0000-0002-8473-8824').
+- **identifiedBy:** Nombre de la persona que identificó la observación (ejemplo: 'Lucas Rubio').
+- **identifiedByID:** ID de la persona que identificó la observación (ejemplo: 'https://orcid.org/0000-0003-0179-3180').
+- **captive:** Característica del ejemplar, si está en estado salvaje o cautivo (ejemplo: 'wild').
+- **eventDate:** Fecha de la observación (ejemplo: '2018-03-31T08:09:00-03:00').
+- **eventTime:** Hora de la observación (ejemplo: '08:09:00-03:00').
+- **verbatimEventDate:** Fecha y hora de la observación en crudo (ejemplo: '31/3/2018 08:09').
+- **verbatimLocality:** Lugar donde se realizó la observación en crudo (ejemplo: 'Gral Obligado, Santa Fe, Argentina').
+- **decimalLatitude:** Latitud decimal (ejemplo: '-34.6037').
+- **decimalLongitude:** Longitud decimal (ejemplo: '-58.3816').
+- **coordinateUncertaintyInMeters:** Incertidumbre de la coordenada en metros (ejemplo: '50').
+- **geodeticDatum:** El elipsoide, datum geodésico o sistema de referencia espacial (SRS) sobre el cual se basan las coordenadas geográficas dadas en decimalLatitude y decimalLongitude (ejemplo: 'EPSG:4326').
+- **countryCode:** Código del país (ejemplo: 'AR').
+- **stateProvince:** Provincia o estado (ejemplo: 'Buenos Aires').
+- **identificationID:** Un identificador para la identificación (el conjunto de información asociado a la asignación de un nombre científico). Puede ser un identificador único global o un identificador específico del conjunto de datos (ejemplo: '95899387').
+- **dateIdentified:** La fecha y hora en la que se determinó que el sujeto representaba el Taxon (ejemplo: '2020-04-17T04:09:14Z').
+- **identificationRemarks:** Comentarios o notas sobre la identificación (ejemplo: 'Por la coloraciÃ³n del pico parece ser esta.').
+- **taxonID:** Un identificador para el conjunto de información taxonómica. Puede ser un identificador único global o un identificador específico del conjunto de datos (ejemplo: '15764').
+- **scientificName:** Nombre científico de la especie (ejemplo: '*Elaenia chilensis*').
+- **taxonRank:** Rango taxonómico (ejemplo: 'species').
+- **kingdom:** Clasificación taxonómica completa (ejemplo: 'Animalia').
+- **phylum:** Clasificación taxonómica completa (ejemplo: 'Chordata').
+- **class:** Clasificación taxonómica completa (ejemplo: 'Aves').
+- **order:** Clasificación taxonómica completa (ejemplo: 'Passeriformes').
+- **family:** Clasificación taxonómica completa (ejemplo: 'Thamnophilidae').
+- **genus:** Clasificación taxonómica completa (ejemplo: 'Thamnophilus').
+- **license:** Licencia de uso (ejemplo: 'https://creativecommons.org/licenses/by/4.0/').
+- **rightsHolder:** Responsable de los derechos (ejemplo: 'Pablo H Capovilla').
+- **inaturalistLogin:** ID de login en iNaturalist del responsable de los derechos (ejemplo: 'pablohcapovilla').
+- **publishingCountry:** País de publicación (ejemplo: 'AR').
+- **projectID:** Un identificador para el proyecto al que pertenece un registro (ejemplo: 'https://www.inaturalist.org/projects/global-roadkill-observations|https://www.inaturalist.org/projects/serpientes-atropelladas-argentina|https://www.inaturalist.org/projects/fauna-atropellada-en-rutas-santafesinas-argentina|https://www.inaturalist.org/projects/red-argentina-de-monitoreo-de-fauna-atropellada').
+- **sex:** Sexo del ejemplar (ejemplo: 'male, female').
+- **lifeStage:** Estadío en la vida del ejemplar (ejemplo: 'adult').
+- **reproductiveCondition:** Forma de reproducción del ejemplar (ejemplo: 'flowers').
+- **vitality:** Estado del ejemplar (ejemplo: 'alive').
+- **dynamicProperties:** Una lista de mediciones, datos, características o afirmaciones adicionales sobre el registro. Su propósito es proporcionar un mecanismo para la estructuración del contenido (ejemplo: '{"evidenceOfPresence":"organism"}').
